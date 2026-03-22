@@ -1,0 +1,17 @@
+{
+  "name": "Water Can Supply",
+  "short_name": "Water Delivery",
+  "description": "App to manage water can deliveries.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f9fa",
+  "theme_color": "#0d6efd",
+  "icons": [
+    {
+      "src": "/static/app_icon.png",
+      "sizes": "192x192 512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

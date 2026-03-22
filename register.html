@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-6 col-lg-5">
+        <div class="card mt-2 mb-5">
+            <div class="card-body p-4">
+                <h3 class="text-center mb-4">Create Account</h3>
+                <form method="POST">
+                    <div class="mb-3">
+                        <label class="form-label">Username</label>
+                        <input type="text" name="username" class="form-control" required
+                            placeholder="Choose a username">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Password</label>
+                        <input type="password" name="password" class="form-control" required
+                            placeholder="Create a password">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Delivery Address</label>
+                        <textarea name="address" class="form-control" rows="2"
+                            placeholder="Enter delivery address"></textarea>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Phone Number</label>
+                        <input type="tel" name="phone" class="form-control" placeholder="Mobile Number">
+                    </div>
+                    <div class="mb-4">
+                        <label class="form-label">Account Role</label>
+                        <select name="role" class="form-select">
+                            <option value="Customer" selected>Customer</option>
+                            <option value="Owner">Owner (For Demo/Admin)</option>
+                        </select>
+                        <small class="text-muted">In a real app, Owner registration would be restricted.</small>
+                    </div>
+                    <div class="d-grid">
+                        <button type="submit" class="btn btn-primary">Register</button>
+                    </div>
+                </form>
+                <div class="text-center mt-3">
+                    <small>Already have an account? <a href="{{ url_for('login') }}">Login here</a></small>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
